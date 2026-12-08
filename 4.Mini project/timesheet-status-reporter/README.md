@@ -10,7 +10,7 @@ A Streamlit app that reads a team's timesheet CSV, validates every row, and calc
 
 ## Demo
 
-[![Demo of the Project Timesheet Status Reporter: dashboard, timesheet upload and data-quality warnings, AI search, project analytics, AI project reports and the weekly status email](docs/demo.gif)](https://github.com/Roshan007M/mini-project-44612031/raw/main/docs/demo.mp4)
+[[[[![Demo of the Project Timesheet Status Reporter: dashboard, timesheet upload and data-quality warnings, AI search, project analytics, AI project reports and the weekly status email](docs/demo.gif)](https://github.com/Roshan007M/mini-project-44612031/raw/main/docs/demo.mp4)](https://github.com/Roshan007M/github-template-kit-44612031/issues/1#issue-6869248017)](https://github.com/Roshan007M/github-template-kit-44612031/issues/1#issue-6869248017)](https://github.com/Roshan007M/github-template-kit-44612031/issues/1#issue-6869248017)
 
 *Preview at 3× speed.* **⬇ [Download the full 2 min 17 s demo (MP4, 9.4 MB)](https://github.com/Roshan007M/mini-project-44612031/raw/main/docs/demo.mp4)**
 
