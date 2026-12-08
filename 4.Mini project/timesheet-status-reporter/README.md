@@ -10,9 +10,10 @@ A Streamlit app that reads a team's timesheet CSV, validates every row, and calc
 
 ## Demo
 
-[[[[![Demo of the Project Timesheet Status Reporter: dashboard, timesheet upload and data-quality warnings, AI search, project analytics, AI project reports and the weekly status email](docs/demo.gif)](https://github.com/Roshan007M/mini-project-44612031/raw/main/docs/demo.mp4)](https://github.com/Roshan007M/github-template-kit-44612031/issues/1#issue-6869248017)](https://github.com/Roshan007M/github-template-kit-44612031/issues/1#issue-6869248017)](https://github.com/Roshan007M/github-template-kit-44612031/issues/1#issue-6869248017)
+https://github.com/user-attachments/assets/b4a4178e-3e73-4952-8db7-988abf5009e8
 
-*Preview at 3× speed.* **⬇ [Download the full 2 min 17 s demo (MP4, 9.4 MB)](https://github.com/Roshan007M/mini-project-44612031/raw/main/docs/demo.mp4)**
+*Preview at 3× speed.*
+
 
 The recording is from the app running on Windows with a real Groq key (sidebar: *Groq API key found · model openai/gpt-oss-120b*). It opens on the dashboard: 7 projects, 1,550.5 hours, 86.94% average budget used, 2 projects over budget and 7 suspicious entries. It then shows the upload page with the reviewed dataset and data-quality warnings, and an AI search, *Show Zephyr work on dashboards between 20 and 30 November*, which returns 2 records and 17.5 hours. Next come the analytics charts, the weekly effort table and the task summaries. On the AI Project Reports page, Helix Security Audit (RED, 163.0 of 150.0 hours, 108.67%) gets an AI work summary and status explanation, each marked *checked by Python guard*. It ends with the generated weekly status email, including the 7 entries requiring review and the follow-up actions.
 
