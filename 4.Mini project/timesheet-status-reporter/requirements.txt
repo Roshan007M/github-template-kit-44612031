@@ -1,0 +1,8 @@
+# AI-59 Project Timesheet Status Reporter
+# Tested with Python 3.11 (pinned versions install on Windows 10/11, 64-bit)
+streamlit==1.68.0
+pandas==2.3.3
+plotly==7.2.0
+groq==1.7.0
+python-dotenv==1.2.4
+pytest==9.2.0

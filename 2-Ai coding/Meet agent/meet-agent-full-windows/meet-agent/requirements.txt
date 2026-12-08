@@ -1,0 +1,6 @@
+playwright>=1.45
+requests>=2.31
+# voice mode (python agent.py --voice)
+sounddevice>=0.4.6
+numpy>=1.24
+SpeechRecognition>=3.10

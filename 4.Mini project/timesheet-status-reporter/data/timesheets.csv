@@ -1,0 +1,241 @@
+entry_id,employee,project,task,date,hours,budget_hours
+TS-0001,EMP-001,Apollo CRM Revamp,User acceptance testing support,2026-11-02,8.5,400
+TS-0002,EMP-014,Atlas HR Integration,Integration test case preparation,2026-11-02,8.0,500
+TS-0003,EMP-010,Helix Security Audit,Remediation follow-up meetings,2026-11-02,7.0,150
+TS-0004,EMP-012,Helix Security Audit,Firewall rule review,2026-11-02,2.0,150
+TS-0005,EMP-006,Orion Data Migration,ETL pipeline development,2026-11-02,6.5,260
+TS-0006,EMP-015,Orion Data Migration,Migration dry run,2026-11-02,8.5,260
+TS-0007,EMP-007,Phoenix Mobile App,API integration for order history,2026-11-02,6.5,220
+TS-0008,EMP-008,Phoenix Mobile App,Offline sync implementation,2026-11-02,6.0,220
+TS-0009,EMP-002,Zephyr Analytics Portal,Dashboard performance tuning,2026-11-02,7.5,300
+TS-0010,EMP-004,Zephyr Analytics Portal,KPI definition workshop,2026-11-02,4.5,300
+TS-0011,EMP-001,Apollo CRM Revamp,Bug fixing from sprint review,2026-11-03,8.5,400
+TS-0012,EMP-006,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-03,6.5,0
+TS-0013,EMP-009,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-03,6.5,0
+TS-0014,EMP-014,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-03,3.5,0
+TS-0015,EMP-014,Nimbus Cloud Upgrade,Kubernetes cluster upgrade planning,2026-11-03,5.0,0
+TS-0016,EMP-002,Zephyr Analytics Portal,Data warehouse view creation,2026-11-03,3.0,300
+TS-0017,EMP-004,Zephyr Analytics Portal,Interactive chart development,2026-11-03,9.0,300
+TS-0018,EMP-013,Zephyr Analytics Portal,Interactive chart development,2026-11-03,9.0,300
+TS-0019,EMP-001,Apollo CRM Revamp,CRM data model review,2026-11-04,4.0,400
+TS-0020,EMP-002,Apollo CRM Revamp,User acceptance testing support,2026-11-04,7.5,400
+TS-0021,EMP-003,Apollo CRM Revamp,Role-based access configuration,2026-11-04,6.0,400
+TS-0022,EMP-013,Apollo CRM Revamp,Customer 360 view API development,2026-11-04,8.5,400
+TS-0023,EMP-010,Helix Security Audit,Firewall rule review,2026-11-04,7.5,150
+TS-0024,EMP-006,Orion Data Migration,Performance tuning of bulk loads,2026-11-04,7.5,260
+TS-0025,EMP-005,Zephyr Analytics Portal,Dashboard performance tuning,2026-11-04,9.0,300
+TS-0026,EMP-013,Apollo CRM Revamp,Customer 360 view API development,2026-11-05,6.5,400
+TS-0027,EMP-010,Helix Security Audit,Access control audit,2026-11-05,7.0,150
+TS-0028,EMP-009,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-05,1.5,0
+TS-0029,EMP-009,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-05,7.0,0
+TS-0030,EMP-004,Orion Data Migration,Migration dry run,2026-11-05,7.0,260
+TS-0031,EMP-007,Phoenix Mobile App,Release candidate regression testing,2026-11-05,6.5,220
+TS-0032,EMP-005,Zephyr Analytics Portal,Interactive chart development,2026-11-05,9.0,300
+TS-0033,EMP-002,Apollo CRM Revamp,CRM data model review,2026-11-06,3.5,400
+TS-0034,EMP-014,Nimbus Cloud Upgrade,Monitoring dashboard setup,2026-11-06,6.0,0
+TS-0035,EMP-004,Orion Data Migration,ETL pipeline development,2026-11-06,6.5,260
+TS-0036,EMP-006,Orion Data Migration,Migration dry run,2026-11-06,5.5,260
+TS-0037,EMP-015,Orion Data Migration,Legacy schema analysis,2026-11-06,7.5,260
+TS-0038,EMP-008,Phoenix Mobile App,Release candidate regression testing,2026-11-06,9.0,220
+TS-0039,EMP-005,Zephyr Analytics Portal,Dashboard wireframe design,2026-11-06,4.0,300
+TS-0040,EMP-013,Zephyr Analytics Portal,Dashboard performance tuning,2026-11-06,7.0,300
+TS-0041,EMP-001,Apollo CRM Revamp,Email campaign integration,2026-11-09,8.0,400
+TS-0042,EMP-003,Apollo CRM Revamp,Customer 360 view API development,2026-11-09,4.5,400
+TS-0043,EMP-013,Apollo CRM Revamp,Sales pipeline report build,2026-11-09,3.0,400
+TS-0044,EMP-012,Helix Security Audit,Remediation follow-up meetings,2026-11-09,8.5,150
+TS-0045,EMP-004,Orion Data Migration,Performance tuning of bulk loads,2026-11-09,7.0,260
+TS-0046,EMP-015,Orion Data Migration,ETL pipeline development,2026-11-09,9.0,260
+TS-0047,EMP-008,Phoenix Mobile App,App store submission preparation,2026-11-09,4.0,220
+TS-0048,EMP-002,Zephyr Analytics Portal,Dashboard performance tuning,2026-11-09,8.0,300
+TS-0049,EMP-001,Apollo CRM Revamp,Email campaign integration,2026-11-10,4.0,400
+TS-0050,EMP-013,Apollo CRM Revamp,Lead management screen redesign,2026-11-10,7.0,400
+TS-0051,EMP-009,Atlas HR Integration,Employee master data sync job,2026-11-10,4.5,500
+TS-0052,EMP-006,Orion Data Migration,Reconciliation report preparation,2026-11-10,8.5,260
+TS-0053,EMP-007,Phoenix Mobile App,Login and onboarding screens,2026-11-10,8.5,220
+TS-0054,EMP-002,Zephyr Analytics Portal,Stakeholder demo preparation,2026-11-10,9.0,300
+TS-0055,EMP-004,Zephyr Analytics Portal,Stakeholder demo preparation,2026-11-10,9.0,300
+TS-0056,EMP-005,Zephyr Analytics Portal,KPI definition workshop,2026-11-10,5.0,300
+TS-0057,EMP-013,Apollo CRM Revamp,Sales pipeline report build,2026-11-11,7.0,400
+TS-0058,EMP-010,Atlas HR Integration,Integration test case preparation,2026-11-11,4.5,500
+TS-0059,EMP-010,Helix Security Audit,Firewall rule review,2026-11-11,2.5,150
+TS-0060,EMP-011,Helix Security Audit,Firewall rule review,2026-11-11,5.0,150
+TS-0061,EMP-014,Nimbus Cloud Upgrade,Infrastructure-as-code updates,2026-11-11,5.5,0
+TS-0062,EMP-004,Orion Data Migration,ETL pipeline development,2026-11-11,5.5,260
+TS-0063,EMP-006,Orion Data Migration,Reconciliation report preparation,2026-11-11,5.5,260
+TS-0064,EMP-015,Orion Data Migration,Data validation scripts for customer table,2026-11-11,3.0,260
+TS-0065,EMP-008,Phoenix Mobile App,API integration for order history,2026-11-11,5.5,220
+TS-0066,EMP-002,Zephyr Analytics Portal,Dashboard wireframe design,2026-11-11,2.5,300
+TS-0067,EMP-002,Apollo CRM Revamp,Lead management screen redesign,2026-11-12,9.0,400
+TS-0068,EMP-003,Apollo CRM Revamp,CRM data model review,2026-11-12,5.0,400
+TS-0069,EMP-009,Atlas HR Integration,Requirements workshop with HR team,2026-11-12,4.5,500
+TS-0070,EMP-014,Atlas HR Integration,Employee master data sync job,2026-11-12,7.0,500
+TS-0071,EMP-006,Nimbus Cloud Upgrade,Monitoring dashboard setup,2026-11-12,7.0,0
+TS-0072,EMP-015,Orion Data Migration,Legacy schema analysis,2026-11-12,6.5,260
+TS-0073,EMP-007,Phoenix Mobile App,Emergency hotfix for login crash on Android,2026-11-12,13.5,220
+TS-0074,EMP-008,Phoenix Mobile App,Offline sync implementation,2026-11-12,8.0,220
+TS-0075,EMP-004,Zephyr Analytics Portal,Portal performance testing,2026-11-12,7.5,300
+TS-0076,EMP-005,Zephyr Analytics Portal,Interactive chart development,2026-11-12,8.0,300
+TS-0077,EMP-013,Apollo CRM Revamp,User acceptance testing support,2026-11-13,6.0,400
+TS-0078,EMP-014,Atlas HR Integration,Leave management API integration,2026-11-13,6.5,500
+TS-0079,EMP-011,Helix Security Audit,Threat modelling session,2026-11-13,3.5,150
+TS-0080,EMP-012,Helix Security Audit,Access control audit,2026-11-13,2.5,150
+TS-0081,EMP-012,Helix Security Audit,Firewall rule review,2026-11-13,7.5,150
+TS-0082,EMP-004,Orion Data Migration,Legacy schema analysis,2026-11-13,7.0,260
+TS-0083,EMP-007,Phoenix Mobile App,API integration for order history,2026-11-13,4.5,220
+TS-0084,EMP-015,Phoenix Mobile App,Release candidate regression testing,2026-11-13,7.5,220
+TS-0085,EMP-002,Zephyr Analytics Portal,Dashboard wireframe design,2026-11-13,8.0,300
+TS-0086,EMP-005,Zephyr Analytics Portal,Interactive chart development,2026-11-13,8.0,300
+TS-0087,EMP-002,Apollo CRM Revamp,Bug fixing from sprint review,2026-11-16,4.0,400
+TS-0088,EMP-010,Atlas HR Integration,Integration test case preparation,2026-11-16,9.0,500
+TS-0089,EMP-006,Orion Data Migration,Legacy schema analysis,2026-11-16,3.5,260
+TS-0090,EMP-004,Zephyr Analytics Portal,Data warehouse view creation,2026-11-16,8.0,300
+TS-0091,EMP-005,Zephyr Analytics Portal,Row-level security setup,2026-11-16,9.0,300
+TS-0092,EMP-013,Zephyr Analytics Portal,Data warehouse view creation,2026-11-16,9.0,300
+TS-0093,EMP-001,Apollo CRM Revamp,CRM data model review,2026-11-17,7.0,400
+TS-0094,EMP-002,Apollo CRM Revamp,User acceptance testing support,2026-11-17,6.0,400
+TS-0095,EMP-009,Atlas HR Integration,Integration test case preparation,2026-11-17,8.5,500
+TS-0096,EMP-010,Helix Security Audit,Firewall rule review,2026-11-17,2.0,150
+TS-0097,EMP-010,Helix Security Audit,Security findings report drafting,2026-11-17,4.0,150
+TS-0098,EMP-012,Helix Security Audit,Firewall rule review,2026-11-17,7.5,150
+TS-0099,EMP-014,Nimbus Cloud Upgrade,Infrastructure-as-code updates,2026-11-17,6.5,0
+TS-0100,EMP-004,Orion Data Migration,Legacy schema analysis,2026-11-17,9.0,260
+TS-0101,EMP-006,Orion Data Migration,Reconciliation report preparation,2026-11-17,6.5,260
+TS-0102,EMP-003,Phoenix Mobile App,UI polish from design review,2026-11-17,5.0,220
+TS-0103,EMP-008,Phoenix Mobile App,App store submission preparation,2026-11-17,7.5,220
+TS-0104,EMP-005,Zephyr Analytics Portal,Portal performance testing,2026-11-17,9.0,300
+TS-0105,EMP-002,Apollo CRM Revamp,Email campaign integration,2026-11-18,3.0,400
+TS-0106,EMP-014,Atlas HR Integration,Requirements workshop with HR team,2026-11-18,6.5,500
+TS-0107,EMP-010,Helix Security Audit,Firewall rule review,2026-11-18,6.5,150
+TS-0108,EMP-009,Nimbus Cloud Upgrade,Cloud cost assessment,2026-11-18,4.5,0
+TS-0109,EMP-009,Nimbus Cloud Upgrade,Kubernetes cluster upgrade planning,2026-11-18,5.5,0
+TS-0110,EMP-006,Orion Data Migration,Reconciliation report preparation,2026-11-18,6.0,260
+TS-0111,EMP-015,Orion Data Migration,ETL pipeline development,2026-11-18,7.5,260
+TS-0112,EMP-001,Apollo CRM Revamp,CRM data model review,2026-11-19,4.5,400
+TS-0113,EMP-010,Atlas HR Integration,Employee master data sync job,2026-11-19,4.5,500
+TS-0114,EMP-014,Atlas HR Integration,Leave management API integration,2026-11-19,6.0,500
+TS-0115,EMP-011,Helix Security Audit,Penetration test execution - overnight run,2026-11-19,24.0,150
+TS-0116,EMP-006,Nimbus Cloud Upgrade,Cloud cost assessment,2026-11-19,6.0,0
+TS-0117,EMP-004,Zephyr Analytics Portal,Stakeholder demo preparation,2026-11-19,5.5,300
+TS-0118,EMP-005,Zephyr Analytics Portal,Interactive chart development,2026-11-19,4.5,300
+TS-0119,EMP-013,Zephyr Analytics Portal,KPI definition workshop,2026-11-19,7.0,300
+TS-0120,EMP-001,Apollo CRM Revamp,Customer 360 view API development,2026-11-20,4.5,400
+TS-0121,EMP-013,Apollo CRM Revamp,User acceptance testing support,2026-11-20,4.0,400
+TS-0122,EMP-010,Atlas HR Integration,Leave management API integration,2026-11-20,3.0,500
+TS-0123,EMP-012,Helix Security Audit,Vulnerability remediation verification,2026-11-20,16.0,150
+TS-0124,EMP-006,Nimbus Cloud Upgrade,Kubernetes cluster upgrade planning,2026-11-20,6.0,0
+TS-0125,EMP-009,Nimbus Cloud Upgrade,Monitoring dashboard setup,2026-11-20,8.5,0
+TS-0126,EMP-014,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-20,5.0,0
+TS-0127,EMP-003,Phoenix Mobile App,Login and onboarding screens,2026-11-20,4.5,220
+TS-0128,EMP-007,Phoenix Mobile App,Push notification service,2026-11-20,8.5,220
+TS-0129,EMP-008,Phoenix Mobile App,Push notification service,2026-11-20,6.5,220
+TS-0130,EMP-001,Apollo CRM Revamp,Lead management screen redesign,2026-11-23,6.0,400
+TS-0131,EMP-002,Apollo CRM Revamp,User acceptance testing support,2026-11-23,2.0,400
+TS-0132,EMP-003,Apollo CRM Revamp,Role-based access configuration,2026-11-23,6.5,400
+TS-0133,EMP-013,Apollo CRM Revamp,Email campaign integration,2026-11-23,9.0,400
+TS-0134,EMP-010,Atlas HR Integration,Employee master data sync job,2026-11-23,8.0,500
+TS-0135,EMP-014,Nimbus Cloud Upgrade,Infrastructure-as-code updates,2026-11-23,3.5,0
+TS-0136,EMP-004,Orion Data Migration,Cutover plan documentation,2026-11-23,5.0,260
+TS-0137,EMP-006,Orion Data Migration,Performance tuning of bulk loads,2026-11-23,6.0,260
+TS-0138,EMP-015,Orion Data Migration,Migration dry run,2026-11-23,8.0,260
+TS-0139,EMP-007,Phoenix Mobile App,Push notification service,2026-11-23,8.0,220
+TS-0140,EMP-001,Apollo CRM Revamp,Bug fixing from sprint review,2026-11-24,5.0,400
+TS-0141,EMP-002,Apollo CRM Revamp,Bug fixing from sprint review,2026-11-24,6.5,400
+TS-0142,EMP-010,Atlas HR Integration,Integration test case preparation,2026-11-24,3.0,500
+TS-0143,EMP-014,Atlas HR Integration,Employee master data sync job,2026-11-24,4.5,500
+TS-0144,EMP-010,Helix Security Audit,Threat modelling session,2026-11-24,6.5,150
+TS-0145,EMP-011,Helix Security Audit,Firewall rule review,2026-11-24,4.0,150
+TS-0146,EMP-006,Nimbus Cloud Upgrade,Cloud cost assessment,2026-11-24,5.0,0
+TS-0147,EMP-004,Orion Data Migration,Data validation scripts for customer table,2026-11-24,7.5,260
+TS-0148,EMP-015,Orion Data Migration,Cutover plan documentation,2026-11-24,7.5,260
+TS-0149,EMP-003,Phoenix Mobile App,Release candidate regression testing,2026-11-24,8.5,220
+TS-0150,EMP-007,Phoenix Mobile App,Crash analytics investigation,2026-11-24,7.0,220
+TS-0151,EMP-008,Phoenix Mobile App,Crash analytics investigation,2026-11-24,5.5,220
+TS-0152,EMP-004,Zephyr Analytics Portal,KPI definition workshop,2026-11-24,6.0,300
+TS-0153,EMP-005,Zephyr Analytics Portal,Dashboard wireframe design,2026-11-24,9.0,300
+TS-0154,EMP-013,Zephyr Analytics Portal,Row-level security setup,2026-11-24,5.5,300
+TS-0155,EMP-001,Apollo CRM Revamp,CRM data model review,2026-11-25,2.5,400
+TS-0156,EMP-010,Atlas HR Integration,Error handling for sync failures,2026-11-25,7.0,500
+TS-0157,EMP-014,Atlas HR Integration,Error handling for sync failures,2026-11-25,5.0,500
+TS-0158,EMP-011,Helix Security Audit,Security findings report drafting,2026-11-25,7.0,150
+TS-0159,EMP-015,Orion Data Migration,ETL pipeline development,2026-11-25,7.5,260
+TS-0160,EMP-007,Phoenix Mobile App,Offline sync implementation,2026-11-25,3.5,220
+TS-0161,EMP-008,Phoenix Mobile App,UI polish from design review,2026-11-25,8.5,220
+TS-0162,EMP-015,Phoenix Mobile App,UI polish from design review,2026-11-25,2.0,220
+TS-0163,EMP-005,Zephyr Analytics Portal,Dashboard wireframe design,2026-11-25,8.5,300
+TS-0164,EMP-001,Apollo CRM Revamp,Bug fixing from sprint review,2026-11-26,9.0,400
+TS-0165,EMP-013,Apollo CRM Revamp,CRM data model review,2026-11-26,3.0,400
+TS-0166,EMP-014,Atlas HR Integration,Integration test case preparation,2026-11-26,9.0,500
+TS-0167,EMP-010,Helix Security Audit,Security findings report drafting,2026-11-26,7.0,150
+TS-0168,EMP-012,Helix Security Audit,Remediation follow-up meetings,2026-11-26,4.0,150
+TS-0169,EMP-006,Nimbus Cloud Upgrade,Infrastructure-as-code updates,2026-11-26,8.5,0
+TS-0170,EMP-009,Nimbus Cloud Upgrade,Kubernetes cluster upgrade planning,2026-11-26,3.5,0
+TS-0171,EMP-015,Orion Data Migration,Reconciliation report preparation,2026-11-26,7.5,260
+TS-0172,EMP-003,Phoenix Mobile App,API integration for order history,2026-11-26,9.0,220
+TS-0173,EMP-008,Phoenix Mobile App,Release candidate regression testing,2026-11-26,14.0,220
+TS-0174,EMP-004,Zephyr Analytics Portal,Row-level security setup,2026-11-26,7.5,300
+TS-0175,EMP-013,Zephyr Analytics Portal,Stakeholder demo preparation,2026-11-26,4.0,300
+TS-0176,EMP-002,Apollo CRM Revamp,Bug fixing from sprint review,2026-11-27,5.0,400
+TS-0177,EMP-003,Apollo CRM Revamp,Lead management screen redesign,2026-11-27,7.0,400
+TS-0178,EMP-009,Atlas HR Integration,Requirements workshop with HR team,2026-11-27,8.5,500
+TS-0179,EMP-010,Atlas HR Integration,Leave management API integration,2026-11-27,7.0,500
+TS-0180,EMP-012,Helix Security Audit,Firewall rule review,2026-11-27,3.5,150
+TS-0181,EMP-006,Orion Data Migration,Migration dry run,2026-11-27,2.5,260
+TS-0182,EMP-003,Phoenix Mobile App,Push notification service,2026-11-27,2.0,220
+TS-0183,EMP-007,Phoenix Mobile App,Offline sync implementation,2026-11-27,2.5,220
+TS-0184,EMP-007,Phoenix Mobile App,Offline sync implementation,2026-11-27,5.5,220
+TS-0185,EMP-015,Phoenix Mobile App,Offline sync implementation,2026-11-27,8.5,220
+TS-0186,EMP-004,Zephyr Analytics Portal,Row-level security setup,2026-11-27,9.0,300
+TS-0187,EMP-005,Zephyr Analytics Portal,Interactive chart development,2026-11-27,4.5,300
+TS-0188,EMP-001,Apollo CRM Revamp,Sales pipeline report build,2026-11-30,3.0,400
+TS-0189,EMP-002,Apollo CRM Revamp,Email campaign integration,2026-11-30,7.5,400
+TS-0190,EMP-003,Apollo CRM Revamp,User acceptance testing support,2026-11-30,9.0,400
+TS-0191,EMP-009,Atlas HR Integration,Payroll system interface mapping,2026-11-30,5.0,500
+TS-0192,EMP-010,Atlas HR Integration,Requirements workshop with HR team,2026-11-30,6.5,500
+TS-0193,EMP-014,Atlas HR Integration,Payroll system interface mapping,2026-11-30,6.0,500
+TS-0194,EMP-011,Helix Security Audit,Access control audit,2026-11-30,7.5,150
+TS-0195,EMP-004,Orion Data Migration,Reconciliation report preparation,2026-11-30,8.5,260
+TS-0196,EMP-015,Orion Data Migration,Cutover plan documentation,2026-11-30,6.0,260
+TS-0197,EMP-007,Phoenix Mobile App,Crash analytics investigation,2026-11-30,9.0,220
+TS-0198,EMP-005,Zephyr Analytics Portal,Portal performance testing,2026-11-30,4.0,300
+TS-0199,EMP-013,Zephyr Analytics Portal,Stakeholder demo preparation,2026-11-30,8.5,300
+TS-0200,EMP-002,Apollo CRM Revamp,Bug fixing from sprint review,2026-12-01,7.5,400
+TS-0201,EMP-013,Apollo CRM Revamp,User acceptance testing support,2026-12-01,4.0,400
+TS-0202,EMP-009,Atlas HR Integration,Leave management API integration,2026-12-01,9.0,500
+TS-0203,EMP-010,Atlas HR Integration,Employee master data sync job,2026-12-01,6.0,500
+TS-0204,EMP-011,Helix Security Audit,Vulnerability scan execution,2026-12-01,8.5,150
+TS-0205,EMP-006,Nimbus Cloud Upgrade,Infrastructure-as-code updates,2026-12-01,6.0,0
+TS-0206,EMP-014,Nimbus Cloud Upgrade,Backup and restore testing,2026-12-01,3.0,0
+TS-0207,EMP-014,Nimbus Cloud Upgrade,Infrastructure-as-code updates,2026-12-01,7.0,0
+TS-0208,EMP-015,Orion Data Migration,Cutover plan documentation,2026-12-01,9.0,260
+TS-0209,EMP-003,Phoenix Mobile App,App store submission preparation,2026-12-01,9.0,220
+TS-0210,EMP-007,Phoenix Mobile App,Crash analytics investigation,2026-12-01,3.5,220
+TS-0211,EMP-008,Phoenix Mobile App,Offline sync implementation,2026-12-01,8.0,220
+TS-0212,EMP-005,Zephyr Analytics Portal,Dashboard performance tuning before demo,2026-12-01,13.0,300
+TS-0213,EMP-009,Atlas HR Integration,Requirements workshop with HR team,2026-12-02,9.0,500
+TS-0214,EMP-014,Atlas HR Integration,Payroll system interface mapping,2026-12-02,6.0,500
+TS-0215,EMP-006,Orion Data Migration,Cutover plan documentation,2026-12-02,5.0,260
+TS-0216,EMP-003,Phoenix Mobile App,App store submission preparation,2026-12-02,2.0,220
+TS-0217,EMP-007,Phoenix Mobile App,App store submission preparation,2026-12-02,4.5,220
+TS-0218,EMP-008,Phoenix Mobile App,UI polish from design review,2026-12-02,8.0,220
+TS-0219,EMP-004,Zephyr Analytics Portal,Portal performance testing,2026-12-02,6.5,300
+TS-0220,EMP-003,Apollo CRM Revamp,Lead management screen redesign,2026-12-03,3.5,400
+TS-0221,EMP-003,Apollo CRM Revamp,CRM data model review,2026-12-03,6.0,400
+TS-0222,EMP-013,Apollo CRM Revamp,Customer 360 view API development,2026-12-03,7.5,400
+TS-0223,EMP-010,Atlas HR Integration,Error handling for sync failures,2026-12-03,4.5,500
+TS-0224,EMP-010,Helix Security Audit,Threat modelling session,2026-12-03,2.0,150
+TS-0225,EMP-006,Nimbus Cloud Upgrade,Monitoring dashboard setup,2026-12-03,8.0,0
+TS-0226,EMP-004,Orion Data Migration,Cutover plan documentation,2026-12-03,8.5,260
+TS-0227,EMP-007,Phoenix Mobile App,Crash analytics investigation,2026-12-03,8.0,220
+TS-0228,EMP-008,Phoenix Mobile App,Crash analytics investigation,2026-12-03,7.5,220
+TS-0229,EMP-002,Zephyr Analytics Portal,Stakeholder demo preparation,2026-12-03,9.0,300
+TS-0230,EMP-005,Zephyr Analytics Portal,Data warehouse view creation,2026-12-03,9.0,300
+TS-0231,EMP-001,Apollo CRM Revamp,CRM data model review,2026-12-04,8.0,400
+TS-0232,EMP-013,Apollo CRM Revamp,CRM data model review,2026-12-04,5.0,400
+TS-0233,EMP-009,Atlas HR Integration,Employee master data sync job,2026-12-04,4.0,500
+TS-0234,EMP-014,Atlas HR Integration,Leave management API integration,2026-12-04,9.0,500
+TS-0235,EMP-009,Nimbus Cloud Upgrade,Infrastructure-as-code updates,2026-12-04,6.0,0
+TS-0236,EMP-004,Orion Data Migration,Data validation scripts for customer table,2026-12-04,8.5,260
+TS-0237,EMP-006,Orion Data Migration,Cutover plan documentation,2026-12-04,4.0,260
+TS-0238,EMP-008,Phoenix Mobile App,Release candidate regression testing,2026-12-04,6.5,220
+TS-0239,EMP-015,Phoenix Mobile App,App store submission preparation,2026-12-04,6.5,220
+TS-0240,EMP-002,Zephyr Analytics Portal,KPI definition workshop,2026-12-04,9.0,300

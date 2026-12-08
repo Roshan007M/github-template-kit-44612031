@@ -1,0 +1,31 @@
+entry_id,employee,project,task,date,hours
+TS-0001,EMP-001,Apollo CRM Revamp,User acceptance testing support,2026-11-02,8.5
+TS-0002,EMP-014,Atlas HR Integration,Integration test case preparation,2026-11-02,8.0
+TS-0003,EMP-010,Helix Security Audit,Remediation follow-up meetings,2026-11-02,7.0
+TS-0004,EMP-012,Helix Security Audit,Firewall rule review,2026-11-02,2.0
+TS-0005,EMP-006,Orion Data Migration,ETL pipeline development,2026-11-02,6.5
+TS-0006,EMP-015,Orion Data Migration,Migration dry run,2026-11-02,8.5
+TS-0007,EMP-007,Phoenix Mobile App,API integration for order history,2026-11-02,6.5
+TS-0008,EMP-008,Phoenix Mobile App,Offline sync implementation,2026-11-02,6.0
+TS-0009,EMP-002,Zephyr Analytics Portal,Dashboard performance tuning,2026-11-02,7.5
+TS-0010,EMP-004,Zephyr Analytics Portal,KPI definition workshop,2026-11-02,4.5
+TS-0011,EMP-001,Apollo CRM Revamp,Bug fixing from sprint review,2026-11-03,8.5
+TS-0012,EMP-006,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-03,6.5
+TS-0013,EMP-009,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-03,6.5
+TS-0014,EMP-014,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-03,3.5
+TS-0015,EMP-014,Nimbus Cloud Upgrade,Kubernetes cluster upgrade planning,2026-11-03,5.0
+TS-0016,EMP-002,Zephyr Analytics Portal,Data warehouse view creation,2026-11-03,3.0
+TS-0017,EMP-004,Zephyr Analytics Portal,Interactive chart development,2026-11-03,9.0
+TS-0018,EMP-013,Zephyr Analytics Portal,Interactive chart development,2026-11-03,9.0
+TS-0019,EMP-001,Apollo CRM Revamp,CRM data model review,2026-11-04,4.0
+TS-0020,EMP-002,Apollo CRM Revamp,User acceptance testing support,2026-11-04,7.5
+TS-0021,EMP-003,Apollo CRM Revamp,Role-based access configuration,2026-11-04,6.0
+TS-0022,EMP-013,Apollo CRM Revamp,Customer 360 view API development,2026-11-04,8.5
+TS-0023,EMP-010,Helix Security Audit,Firewall rule review,2026-11-04,7.5
+TS-0024,EMP-006,Orion Data Migration,Performance tuning of bulk loads,2026-11-04,7.5
+TS-0025,EMP-005,Zephyr Analytics Portal,Dashboard performance tuning,2026-11-04,9.0
+TS-0026,EMP-013,Apollo CRM Revamp,Customer 360 view API development,2026-11-05,6.5
+TS-0027,EMP-010,Helix Security Audit,Access control audit,2026-11-05,7.0
+TS-0028,EMP-009,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-05,1.5
+TS-0029,EMP-009,Nimbus Cloud Upgrade,Backup and restore testing,2026-11-05,7.0
+TS-0030,EMP-004,Orion Data Migration,Migration dry run,2026-11-05,7.0

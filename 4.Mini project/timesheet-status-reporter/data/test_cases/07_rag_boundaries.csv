@@ -1,0 +1,48 @@
+entry_id,employee,project,task,date,hours,budget_hours
+B-001,EMP-101,Project Just Under 80,Design work,2026-11-02,8.0,100
+B-002,EMP-101,Project Just Under 80,Design work,2026-11-03,8.0,100
+B-003,EMP-101,Project Just Under 80,Design work,2026-11-04,8.0,100
+B-004,EMP-101,Project Just Under 80,Design work,2026-11-05,8.0,100
+B-005,EMP-101,Project Just Under 80,Design work,2026-11-06,8.0,100
+B-006,EMP-101,Project Just Under 80,Design work,2026-11-07,8.0,100
+B-007,EMP-101,Project Just Under 80,Design work,2026-11-08,8.0,100
+B-008,EMP-101,Project Just Under 80,Design work,2026-11-09,8.0,100
+B-009,EMP-101,Project Just Under 80,Design work,2026-11-10,8.0,100
+B-010,EMP-101,Project Just Under 80,Design work,2026-11-11,7.5,100
+B-011,EMP-102,Project Exactly 80,Design work,2026-11-02,8.0,100
+B-012,EMP-102,Project Exactly 80,Design work,2026-11-03,8.0,100
+B-013,EMP-102,Project Exactly 80,Design work,2026-11-04,8.0,100
+B-014,EMP-102,Project Exactly 80,Design work,2026-11-05,8.0,100
+B-015,EMP-102,Project Exactly 80,Design work,2026-11-06,8.0,100
+B-016,EMP-102,Project Exactly 80,Design work,2026-11-07,8.0,100
+B-017,EMP-102,Project Exactly 80,Design work,2026-11-08,8.0,100
+B-018,EMP-102,Project Exactly 80,Design work,2026-11-09,8.0,100
+B-019,EMP-102,Project Exactly 80,Design work,2026-11-10,8.0,100
+B-020,EMP-102,Project Exactly 80,Design work,2026-11-11,8.0,100
+B-021,EMP-103,Project Exactly 100,Build work,2026-11-02,8.0,100
+B-022,EMP-103,Project Exactly 100,Build work,2026-11-03,8.0,100
+B-023,EMP-103,Project Exactly 100,Build work,2026-11-04,8.0,100
+B-024,EMP-103,Project Exactly 100,Build work,2026-11-05,8.0,100
+B-025,EMP-103,Project Exactly 100,Build work,2026-11-06,8.0,100
+B-026,EMP-103,Project Exactly 100,Build work,2026-11-07,8.0,100
+B-027,EMP-103,Project Exactly 100,Build work,2026-11-08,8.0,100
+B-028,EMP-103,Project Exactly 100,Build work,2026-11-09,8.0,100
+B-029,EMP-103,Project Exactly 100,Build work,2026-11-10,8.0,100
+B-030,EMP-103,Project Exactly 100,Build work,2026-11-11,8.0,100
+B-031,EMP-103,Project Exactly 100,Build work,2026-11-12,8.0,100
+B-032,EMP-103,Project Exactly 100,Build work,2026-11-13,8.0,100
+B-033,EMP-103,Project Exactly 100,Build work,2026-11-14,4.0,100
+B-034,EMP-104,Project Just Over 100,Build work,2026-11-02,8.0,100
+B-035,EMP-104,Project Just Over 100,Build work,2026-11-03,8.0,100
+B-036,EMP-104,Project Just Over 100,Build work,2026-11-04,8.0,100
+B-037,EMP-104,Project Just Over 100,Build work,2026-11-05,8.0,100
+B-038,EMP-104,Project Just Over 100,Build work,2026-11-06,8.0,100
+B-039,EMP-104,Project Just Over 100,Build work,2026-11-07,8.0,100
+B-040,EMP-104,Project Just Over 100,Build work,2026-11-08,8.0,100
+B-041,EMP-104,Project Just Over 100,Build work,2026-11-09,8.0,100
+B-042,EMP-104,Project Just Over 100,Build work,2026-11-10,8.0,100
+B-043,EMP-104,Project Just Over 100,Build work,2026-11-11,8.0,100
+B-044,EMP-104,Project Just Over 100,Build work,2026-11-12,8.0,100
+B-045,EMP-104,Project Just Over 100,Build work,2026-11-13,8.0,100
+B-046,EMP-104,Project Just Over 100,Build work,2026-11-14,4.5,100
+B-047,EMP-105,Project Zero Budget,Planning,2026-11-02,6.0,0

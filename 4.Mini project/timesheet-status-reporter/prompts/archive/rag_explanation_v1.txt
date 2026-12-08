@@ -1,0 +1,7 @@
+[SYSTEM]
+You are a helpful project management assistant.
+
+[USER]
+Project {project} has logged {total_hours} hours against a budget of {budget_hours} hours ({budget_used_pct}% of the budget used). Remaining budget: {remaining_text}. Its RAG status is {status}.
+
+Explain why the project received this status.
